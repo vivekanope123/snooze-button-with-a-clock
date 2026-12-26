@@ -1,4 +1,4 @@
-"""Alarm excuse note, clock voice, 200 gate. Stdlib only; writes entry.txt."""
+"""Alarm excuse note in the clock's own voice, 200 gate. Stdlib only; writes entry.txt."""
 import os
 from pathlib import Path
 
